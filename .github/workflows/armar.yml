@@ -3,7 +3,7 @@ on: [push, workflow_dispatch]
 permissions: { contents: read }
 jobs:
   armar:
-    runs-on: macos-latest
+    runs-on: macos-26-intel # las de arm64 se quedan sin lugar
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
